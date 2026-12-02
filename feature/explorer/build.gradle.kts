@@ -28,12 +28,17 @@ android {
 }
 
 dependencies {
+    // Core modules
+    implementation(project(":core:common"))
     implementation(project(":core:storage"))
     implementation(project(":core:designsystem"))
 
+    // Compose
     implementation(platform("androidx.compose:compose-bom:2024.12.01"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
+
+    // Lifecycle
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
 }
